@@ -1,0 +1,32 @@
+# Generated credentials and local runtime artifacts
+credentials.txt
+*.env
+*.key
+*.pem
+*.crt
+*.csr
+*.p12
+*.pfx
+
+# Large vendor/install archives
+*.tar.gz
+*.tgz
+*.zip
+*.rar
+*.7z
+
+# Backups and temporary files
+*.bak
+*.backup
+*.orig
+*~
+install.bak-before-codex-fix
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
